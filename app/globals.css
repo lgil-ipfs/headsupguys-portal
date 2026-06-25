@@ -1,0 +1,322 @@
+/* ============================================================
+   HEADSUPGUYS × IBERIAN PACIFIC — COURSE PORTAL DESIGN SYSTEM
+   ============================================================ */
+
+:root {
+  --navy: #0A2540;
+  --navy-mid: #1A3A5C;
+  --blue: #1B6CC8;
+  --blue-light: #2E8CE4;
+  --blue-pale: #EBF4FF;
+  --amber: #E8A020;
+  --amber-light: #F5C552;
+  --amber-pale: #FFF8E6;
+  --green: #1E7E4A;
+  --green-pale: #E8F5EE;
+  --charcoal: #2D2D2D;
+  --cream: #F5F7FA;
+  --white: #FEFEFE;
+  --grey-100: #F0F4F8;
+  --grey-200: #E2E8EF;
+  --grey-400: #9BABBF;
+  --grey-600: #6B7C8F;
+  --text: #1A2B3C;
+
+  --font-display: "Cormorant Garamond", "Merriweather", Georgia, serif;
+  --font-body: "Jost", "Open Sans", system-ui, sans-serif;
+
+  --wrap: 1100px;
+  --nav-h: 68px;
+  --nav-top-h: 34px;
+  --radius: 16px;
+  --radius-sm: 10px;
+
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --shadow-sm: 0 6px 20px rgba(10, 37, 64, .07);
+  --shadow-md: 0 16px 40px rgba(10, 37, 64, .12);
+}
+
+/* ── RESET & BASE ─────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.2s var(--ease);
+}
+
+/* ── UTILITIES ────────────────────────────────────────── */
+.container {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 999px;
+  padding: 11px 24px;
+  cursor: pointer;
+  transition: all 0.2s var(--ease);
+  white-space: nowrap;
+  border: 1.5px solid transparent;
+  font-family: var(--font-body);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #1B6CC8 0%, #1456A0 100%);
+  color: #FFFFFF;
+  border-color: #1456A0;
+  box-shadow: 0 4px 14px rgba(27, 108, 200, .35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(27, 108, 200, .45);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-secondary {
+  background: #FFFFFF;
+  color: var(--navy);
+  border-color: rgba(10, 37, 64, .2);
+}
+
+.btn-secondary:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #1E7E4A 0%, #186038 100%);
+  color: #FFFFFF;
+  border-color: #186038;
+  box-shadow: 0 4px 14px rgba(30, 126, 74, .3);
+}
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid rgba(10, 37, 64, .07);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s var(--ease);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(27, 108, 200, .12);
+}
+
+/* ── COURSE CONTENT STYLES ────────────────────────────── */
+.chapter-content h2 {
+  font-size: 24px;
+  color: var(--navy);
+  margin: 2rem 0 1rem;
+  font-weight: 600;
+}
+
+.chapter-content h2:first-child {
+  margin-top: 0;
+}
+
+.chapter-content p {
+  font-size: 16px;
+  color: #3A4E60;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.chapter-content ul {
+  margin: 1rem 0 1.5rem 1.5rem;
+}
+
+.chapter-content ul li {
+  font-size: 16px;
+  color: #3A4E60;
+  line-height: 1.8;
+  margin-bottom: 0.5rem;
+  list-style-type: disc;
+}
+
+.chapter-content a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ── INFO BOXES ───────────────────────────────────────── */
+.info-box {
+  border-radius: var(--radius-sm);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.info-box h4 {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.6rem;
+}
+
+.info-box p {
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
+.info-box.clinical {
+  background: var(--blue-pale);
+  border-left: 4px solid var(--blue);
+}
+
+.info-box.clinical h4 {
+  color: var(--blue);
+}
+
+.info-box.clinical p {
+  color: #1A3A5C;
+}
+
+.info-box.warning {
+  background: #FFF3CD;
+  border-left: 4px solid var(--amber);
+}
+
+.info-box.warning h4 {
+  color: #8A5A00;
+}
+
+.info-box.warning p {
+  color: #6B4200;
+}
+
+.info-box.warning a {
+  color: var(--blue);
+}
+
+.info-box.review {
+  background: var(--green-pale);
+  border-left: 4px solid var(--green);
+}
+
+.info-box.review h4 {
+  color: var(--green);
+}
+
+.info-box.review p {
+  color: #1A4A2E;
+}
+
+/* ── PROGRESS BAR ─────────────────────────────────────── */
+.progress-bar {
+  height: 6px;
+  background: var(--grey-200);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--blue) 0%, var(--blue-light) 100%);
+  border-radius: 999px;
+  transition: width 0.5s var(--ease);
+}
+
+/* ── TEXTAREA ─────────────────────────────────────────── */
+.answer-textarea {
+  width: 100%;
+  border: 1.5px solid var(--grey-200);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--text);
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 100px;
+  transition: border-color 0.2s var(--ease);
+  background: var(--white);
+}
+
+.answer-textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(27, 108, 200, 0.12);
+}
+
+.answer-textarea::placeholder {
+  color: var(--grey-400);
+}
+
+/* ── CHAPTER COMPLETION BADGE ─────────────────────────── */
+.badge-complete {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--green-pale);
+  color: var(--green);
+  border: 1px solid rgba(30, 126, 74, 0.2);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+.badge-pending {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--amber-pale);
+  color: #8A5A00;
+  border: 1px solid rgba(232, 160, 32, 0.25);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+/* ── CERTIFICATE PRINT STYLES ─────────────────────────── */
+@media print {
+  header, footer, nav, .no-print {
+    display: none !important;
+  }
+  .certificate-card {
+    box-shadow: none !important;
+    border: 2px solid var(--navy) !important;
+  }
+}
